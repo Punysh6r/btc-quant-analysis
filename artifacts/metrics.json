@@ -1,8 +1,8 @@
 {
-  "accuracy": 0.47619047619047616,
-  "macro_f1": 0.27058823529411763,
-  "train_size": 248,
-  "test_size": 63,
+  "accuracy": 0.5522388059701493,
+  "macro_f1": 0.26704014939309056,
+  "train_size": 265,
+  "test_size": 67,
   "classes": [
     "BUY",
     "HOLD",
@@ -15,55 +15,55 @@
   ],
   "threshold_pct": 2.0,
   "horizon": "24h",
-  "trained_at": "2026-11-30T19:49:53.953323+00:00",
+  "trained_at": "2026-12-07T20:22:14.704573+00:00",
   "classification_report": {
     "BUY": {
       "precision": 0.0,
       "recall": 0.0,
       "f1-score": 0.0,
-      "support": 1.0
+      "support": 4.0
     },
     "HOLD": {
-      "precision": 0.5625,
-      "recall": 0.7297297297297297,
-      "f1-score": 0.6352941176470588,
-      "support": 37.0
+      "precision": 0.7659574468085106,
+      "recall": 0.6545454545454545,
+      "f1-score": 0.7058823529411765,
+      "support": 55.0
     },
     "SELL": {
-      "precision": 0.3333333333333333,
-      "recall": 0.12,
-      "f1-score": 0.17647058823529413,
-      "support": 25.0
+      "precision": 0.07692307692307693,
+      "recall": 0.125,
+      "f1-score": 0.09523809523809523,
+      "support": 8.0
     },
-    "accuracy": 0.47619047619047616,
+    "accuracy": 0.5522388059701493,
     "macro avg": {
-      "precision": 0.2986111111111111,
-      "recall": 0.28324324324324324,
-      "f1-score": 0.27058823529411763,
-      "support": 63.0
+      "precision": 0.28096017457719585,
+      "recall": 0.25984848484848483,
+      "f1-score": 0.26704014939309056,
+      "support": 67.0
     },
     "weighted avg": {
-      "precision": 0.4626322751322751,
-      "recall": 0.47619047619047616,
-      "f1-score": 0.4431372549019607,
-      "support": 63.0
+      "precision": 0.6379558834306372,
+      "recall": 0.5522388059701493,
+      "f1-score": 0.59082737572641,
+      "support": 67.0
     }
   },
   "confusion_matrix": [
     [
       0,
-      1,
+      4,
       0
     ],
     [
-      4,
-      27,
-      6
+      7,
+      36,
+      12
     ],
     [
-      2,
-      20,
-      3
+      0,
+      7,
+      1
     ]
   ]
 }
